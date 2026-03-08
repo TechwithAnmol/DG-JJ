@@ -1,0 +1,75 @@
+.select-system {
+  padding: 0;
+}
+
+.select-system-title {
+  font-size: 1.25rem;
+  color: #1C1D3B;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.select-system-current {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.select-system-tile.selected {
+  border-color: #1C1D3B;
+  background: #e8e9f0;
+}
+
+.select-system-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+.select-system-tile {
+  aspect-ratio: 1;
+  min-height: 160px;
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  color: #1C1D3B;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+}
+
+.select-system-tile:hover {
+  border-color: #1C1D3B;
+  box-shadow: 0 4px 12px rgba(28, 29, 59, 0.15);
+}
+
+.select-system-tile-add {
+  text-decoration: none;
+  border-style: dashed;
+  color: #666;
+}
+
+.select-system-tile-add:hover {
+  border-color: #D40B0B;
+  color: #D40B0B;
+}
+
+.select-system-plus-icon {
+  font-size: 2.5rem;
+  color: inherit;
+}
+
+.select-system-message {
+  color: #333;
+  font-size: 1rem;
+}
+
+.select-system-error {
+  color: #D40B0B;
+}

@@ -1,0 +1,69 @@
+.header {
+  background: #1C1D3B;
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-system-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.header-system-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+}
+
+.header-system-prefix {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.header-system-select {
+  padding: 0.2rem 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  background: #fff;
+  color: #1C1D3B;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-user-text {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.header-user-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 1rem;
+}

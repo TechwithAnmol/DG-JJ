@@ -1,0 +1,147 @@
+.table-picker-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.table-picker-modal {
+  background: #fff;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 520px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.table-picker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.table-picker-header h3 {
+  font-size: 1rem;
+  color: #1C1D3B;
+  margin: 0;
+}
+
+.table-picker-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  line-height: 1;
+}
+
+.table-picker-search-row {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.table-picker-search {
+  flex: 1;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.table-picker-search:focus {
+  outline: none;
+  border-color: #1C1D3B;
+}
+
+.table-picker-hint {
+  font-size: 0.75rem;
+  color: #666;
+  margin: 0 1rem 0.25rem;
+}
+
+.table-picker-list-wrap {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 200px;
+  padding: 0 1rem;
+}
+
+.table-picker-list {
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0;
+}
+
+.table-picker-list li {
+  padding: 0.25rem 0;
+}
+
+.table-picker-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.table-picker-list input[type="checkbox"] {
+  flex-shrink: 0;
+}
+
+.table-picker-list label {
+  flex-wrap: wrap;
+}
+
+.table-picker-table-name {
+  font-weight: 500;
+}
+
+.table-picker-table-desc {
+  display: block;
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 0.1rem;
+  margin-left: 1.5rem;
+}
+
+.table-picker-message {
+  padding: 1rem;
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.table-picker-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #eee;
+}
+
+.table-picker-count {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.table-picker-btn {
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  border: none;
+  background: #1C1D3B;
+  color: #fff;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.table-picker-done {
+  background: #1C1D3B;
+}
